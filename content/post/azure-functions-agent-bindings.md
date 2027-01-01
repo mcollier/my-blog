@@ -15,17 +15,24 @@ Here’s my experience so far, which I shared in a lightning talk at the [Decemb
 
 ## The two options
 
-The Agent binding is an input binding. It gives a Python function a configured agent as a typed parameter. I’d use it when the Python function is in charge and I want SDK access.
+Azure Functions has two binding options for Python agent scenarios: the [Agent binding](https://learn.microsoft.com/en-us/azure/azure-functions/functions-agent-bindings) and the [Hosted Skill binding](https://learn.microsoft.com/en-us/azure/azure-functions/functions-hosted-skills-bindings). You can also use the Microsoft Agent Framework SDK directly when you need full control of the agent lifecycle; that's separate from the two bindings.
 
-The Hosted Skill binding is the higher-level, skill-oriented option. It’s also different from a file-based `SKILL.md` skill. The name makes that easy to mix up.
-
-My quick guide to choosing:
-
-- Use the Agent binding when the Python function is primary and you want SDK access.
-- Use the Hosted Skill binding when you want a higher-level, skill-oriented API.
-- Use the Microsoft Agent Framework SDK directly when you need full control of the agent lifecycle.
+- **Agent binding:** An input binding that gives a Python function a configured agent as a typed parameter. I’d use it when the function is in charge and I want SDK access.
+- **Hosted Skill binding:** A higher-level, skill-oriented API. It’s different from a file-based `SKILL.md` skill. The name makes that easy to mix up.
 
 I like the extra control I get with the Agent binding, including custom local tool calls and middleware options. I still need to try more scenarios with both before I know where each one fits best.
+
+## Agent binding code samples
+
+<!-- TODO: Add code samples for the Agent binding only. Do not include Hosted Skill binding samples. -->
+
+### Middleware
+
+<!-- TODO: Add an Agent binding middleware sample. -->
+
+### Custom local Python tool
+
+<!-- TODO: Add an Agent binding sample with a custom local Python tool. -->
 
 ## The froyo demo
 
